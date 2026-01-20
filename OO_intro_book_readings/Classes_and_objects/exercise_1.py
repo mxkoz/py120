@@ -51,7 +51,8 @@ class Car:
         return (f'You decelerated {number}; current speed is {self.current_speed}')
     
     @staticmethod
-    def calculate_mpg(miles, gallons):
+    def calculate_mpg(
+        miles, gallons):
         mileage = (miles / gallons)
         return (f'{mileage} miles per gallon')
 

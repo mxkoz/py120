@@ -1,23 +1,33 @@
 class CircularBuffer:
-    def __init__(self, starting_digit):
-        self.list = []
-        self.put(starting_digit)
-    
+    def __init__(self, list_length):
+        self.buffer = [None] * list_length
+        self.list_length = list_length
+        self.next_oldest = None
+        self.oldest = None
+
     def put(self, digit):
-        if len(self.list) < 3:
-            self.list.append(digit)
+        None_count = 
+        for item in self.buffer:
+            None_count
+        
+        # if None in self.buffer:
+        #     if self.buffer[0] == None:
+        #         self.buffer[0] == digit
+        #         self.o
+        #         return None
+        #     if self.buffer[1] == None:
+        #         self.buffer[1] == digit
+        #         return None
+        #     if self.buffer[2] == None:
+        #         self.buffer[2] == digit
+        #         return None
         else:
             self.get()
-            self.list.append(digit)
+            self.buffer.append(digit)
     
     def get(self):
-        if len(self.list) > 0:
-            self.list.pop(0)
-        else:
-            return None
-
+        self.buffer.pop(0)
     
-
 buffer = CircularBuffer(3)
 
 print(buffer.get() is None)          # True
