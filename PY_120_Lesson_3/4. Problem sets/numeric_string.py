@@ -6,6 +6,11 @@ class Silly:
             self.value = str(value)
     
     def __add__(self, other):
+        if isinstance(self.value, int):
+            
+
+
+
         if self.value.isdigit() or isinstance(self.value, int):
             if isinstance(other, int) or other.isdigit:
                 return int(self.value) + int(other)
